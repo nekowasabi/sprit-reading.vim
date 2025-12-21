@@ -129,5 +129,4 @@ export async function main(denops: Denops): Promise<void> {
     `command! -nargs=1 SpritzSetFontSize call denops#notify("${denops.name}", "setFontSize", [str2nr(<f-args>)])`,
   );
 
-  console.log("Spritz plugin loaded");
 }
